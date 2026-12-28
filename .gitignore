@@ -1,0 +1,8 @@
+airkey.h
+*.pem
+*.prx
+*.sprx
+__pycache__/
+.DS_Store
+.claude/
+!ps3_ready/plugins/ingame_music_streaming.sprx
