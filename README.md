@@ -1,7 +1,13 @@
 # PS3 In-Game Music Streaming - v1.0.0
 
 > [!CAUTION]
-> **Load the plugin after the game has started, never before.** Starting a game while it is loaded can crash the PS3.
+> # <span style="color:#e63946;">⚠️ CRITICAL DISCLAIMER & HARDWARE NOTICE</span>
+>
+> <span style="color:#e63946;">**ALL TESTS HAVE BEEN CONDUCTED EXCLUSIVELY ON MY SPECIFIC CONSOLE CONFIGURATION (PS3 SUPER SLIM, HFW / PS3HEN 4.93) WITH NO OTHER ACTIVE PLUGINS AND WITHOUT WEBMAN. ANY OTHER SETUP OR CONFIGURATION THAT EXPERIENCES ISSUES IS STRICTLY OUTSIDE MY RESPONSIBILITY AND WILL NOT BE ADDRESSED.**</span>
+>
+> <span style="color:#e63946;">**ANY AND ALL ISSUES OR BUG REPORTS MUST BE SUBMITTED DIRECTLY VIA GITHUB ISSUES. FROM NOW ON, ANY REQUESTS FOR HELP OR SUPPORT ON REDDIT WILL BE STRICTLY IGNORED.**</span>
+>
+> <span style="color:#e63946;">**I ACCEPT ABSOLUTELY NO RESPONSIBILITY FOR WHAT YOU DO TO YOUR CONSOLES. YOU ARE FULLY CONSCIOUS AND AWARE OF YOUR OWN ACTIONS. PROCEED AT YOUR OWN RISK.**</span>
 
 [![Platform](https://img.shields.io/badge/Platform-PS3_CFW-orange.svg)]()
 [![Tested Firmware](https://img.shields.io/badge/Tested%20on-Evilnat%204.93%20CEX-success.svg)]()
